@@ -1,0 +1,10 @@
+combo,status,min_axis,mean_axis,multi_axis_obj,best_single_obj,gain_over_best_single,Axis1_cAMP_CREB_Push,Axis2_Proximal_FceRI_Brake,Axis3_NAD_PARP_Brake,Axis4_Collagen_Barrier
+Colforsin_cAMP_Push + PDE4i_Lock + Zileuton_ALOX5i,ok,0.0315,0.0515,0.0405,-0.0125,0.053,0.0805,0.0315,0.0573,0.0367
+Colforsin_cAMP_Push + PDE4i_Lock,ok,0.0254,0.0435,0.0335,-0.0125,0.046,0.0805,0.0315,0.0254,0.0367
+Colforsin_cAMP_Push + PDE4i_Lock + SSRI_SERT_Proxy,ok,0.0254,0.0435,0.0335,-0.0125,0.046,0.0805,0.0315,0.0254,0.0367
+PDE4i_Lock + SYK_BTK_Inhibitors,ok,-0.0019,0.0188,0.0074,-0.0125,0.0199,-0.0019,0.0148,0.0254,0.0367
+GPCR_cAMP_Push + PDE4i_Lock,ok,-0.0115,0.0163,0.001,-0.0125,0.0135,-0.0115,0.0148,0.0254,0.0367
+Colforsin_cAMP_Push + Luteolin_NonSERT_PDE4i + H1_Antihistamine,ok,-0.0396,0.0246,-0.0107,-0.0139,0.0032,0.0805,0.0315,-0.0396,0.026
+PDE4i_Lock + PARPi_Ruca_Veli,ok,-0.0319,0.0112,-0.0125,-0.0125,0.0,-0.0319,0.0148,0.0254,0.0367
+Colforsin_cAMP_Push + Luteolin_NonSERT_PDE4i,ok,-0.0444,0.0234,-0.0139,-0.0139,0.0,0.0805,0.0315,-0.0444,0.026
+Colforsin_cAMP_Push + PDE4i_Lock + Montelukast_Eicosanoid,missing_arms,,,,,,,,,

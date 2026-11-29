@@ -1,0 +1,23 @@
+pathway_id,tier,provenance,n_genes_defined,n_genes_full,n_genes_lm
+KEGG_CAMP_SIGNALING_PATHWAY,Tier1_Standardized_GOBP_KEGG,Enrichr_KEGG_2021_Human::cAMP signaling pathway,216,191,23
+KEGG_FC_EPSILON_RI_SIGNALING_PATHWAY,Tier1_Standardized_GOBP_KEGG,Enrichr_KEGG_2021_Human::Fc epsilon RI signaling pathway,68,60,13
+KEGG_ARACHIDONIC_ACID_METABOLISM,Tier1_Standardized_GOBP_KEGG,Enrichr_KEGG_2021_Human::Arachidonic acid metabolism,61,47,4
+KEGG_NICOTINATE_AND_NICOTINAMIDE_METABOLISM,Tier1_Standardized_GOBP_KEGG,Enrichr_KEGG_2021_Human::Nicotinate and nicotinamide metabolism,35,25,3
+KEGG_ECM_RECEPTOR_INTERACTION,Tier1_Standardized_GOBP_KEGG,Enrichr_KEGG_2021_Human::ECM-receptor interaction,88,82,7
+GOBP_CAMP_MEDIATED_SIGNALING,Tier1_Standardized_GOBP_KEGG,Enrichr_GO_Biological_Process_2023::cAMP-mediated Signaling (GO:0019933),26,24,2
+GOBP_RESPONSE_TO_CAMP,Tier1_Standardized_GOBP_KEGG,Enrichr_GO_Biological_Process_2023::Cellular Response To cAMP (GO:0071320),31,28,0
+GOBP_FC_RECEPTOR_SIGNALING_PATHWAY,Tier1_Standardized_GOBP_KEGG,Enrichr_GO_Biological_Process_2023::Fc Receptor Signaling Pathway (GO:0038093),26,25,7
+GOBP_MAST_CELL_ACTIVATION,Tier1_Standardized_GOBP_KEGG,Enrichr_GO_Biological_Process_2023::Mast Cell Activation Involved In Immune Response (GO:0002279),10,8,2
+GOBP_LEUKOTRIENE_BIOSYNTHETIC_PROCESS,Tier1_Standardized_GOBP_KEGG,Enrichr_GO_Biological_Process_2023::Leukotriene Biosynthetic Process (GO:0019370),19,12,1
+GOBP_EICOSANOID_METABOLIC_PROCESS,Tier1_Standardized_GOBP_KEGG,Enrichr_GO_Biological_Process_2023::Icosanoid Metabolic Process (GO:0006690),52,37,3
+GOBP_NAD_METABOLIC_PROCESS,Tier1_Standardized_GOBP_KEGG,Enrichr_GO_Biological_Process_2023::NAD Metabolic Process (GO:0019674),22,15,0
+GOBP_PROTEIN_ADP_RIBOSYLATION,Tier1_Standardized_GOBP_KEGG,Enrichr_GO_Biological_Process_2023::Regulation Of Protein ADP-ribosylation (GO:0010835),8,5,1
+GOBP_COLLAGEN_FIBRIL_ORGANIZATION,Tier1_Standardized_GOBP_KEGG,Enrichr_GO_Biological_Process_2023::Collagen Fibril Organization (GO:0030199),42,37,4
+GOBP_EPIDERMIS_DEVELOPMENT,Tier1_Standardized_GOBP_KEGG,Enrichr_GO_Biological_Process_2023::Epidermis Development (GO:0008544),85,69,5
+GOBP_KERATINOCYTE_DIFFERENTIATION,Tier1_Standardized_GOBP_KEGG,Enrichr_GO_Biological_Process_2023::Keratinocyte Differentiation (GO:0030216),42,38,4
+cAMP_CREB_Immediate_Early_Response,Tier2_Mechanistic_Subcircuits,Curated_103DvA_v5,12,12,3
+cAMP_Feedback_PDE_Sink,Tier2_Mechanistic_Subcircuits,Curated_103DvA_v5,7,6,0
+cAMP_Upstream_GPCR_ADCY_Core,Tier2_Mechanistic_Subcircuits,Curated_103DvA_v5,11,11,2
+FcEpsilonRI_Proximal_Kinase_Relay,Tier2_Mechanistic_Subcircuits,Curated_103DvA_v5,11,10,4
+Leukotriene_Biosynth,Tier2_Mechanistic_Subcircuits,Curated_103DvA_v5,10,9,1
+NAD_PARP_Effector,Tier2_Mechanistic_Subcircuits,Curated_103DvA_v5,7,5,1
